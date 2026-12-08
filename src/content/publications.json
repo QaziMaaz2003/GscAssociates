@@ -1,0 +1,979 @@
+[
+  {
+    "title": "Standards",
+    "items": [
+      [
+        [
+          {
+            "text": "International Standard 11072, Information Processing - Computer Graphics - Computer Graphics Reference Model",
+            "href": "pubs/CGRM_IS.html"
+          },
+          {
+            "text": ", 1992, George S. Carson, editor"
+          }
+        ],
+        [
+          {
+            "text": "Download a zip file containing this standard",
+            "href": "http://standards.iso.org/ittf/PubliclyAvailableStandards/s019059_ISO_IEC_11072_1992(E).zip"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Introduction to the Computer Graphics Reference Model",
+            "href": "pubs/CGRMIntr.html"
+          },
+          {
+            "text": ", George S. Carson, editor"
+          }
+        ],
+        [
+          {
+            "text": "Download a zip file containing this paper",
+            "href": "pubs/intro.zip"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "International Standard 18026, the Spatial Reference Model (SRM)",
+            "href": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_IEC_18026_Ed1.html"
+          },
+          {
+            "text": ", George S. Carson, editor"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "International Standard 18025, the Environmental Data Coding Specification (EDCS)",
+            "href": "http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_IEC_18025_Ed1.html"
+          },
+          {
+            "text": ", George S. Carson, editor"
+          }
+        ]
+      ]
+    ]
+  },
+  {
+    "title": "Papers",
+    "items": [
+      [
+        [
+          {
+            "text": "Collaboration in Regional Civilian and Military Transportation Planning",
+            "href": "http://www.dodccrp.org/events/12th_ICCRTS/CD/html/papers/067.pdf"
+          }
+        ],
+        [
+          {
+            "text": "with Ed Savacool"
+          }
+        ],
+        [
+          {
+            "text": "12th International Command and Control Research and Technology Symposium,"
+          }
+        ],
+        [
+          {
+            "text": "Newport, Rhode Island, June 2007."
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "A Measurement and Monitoring System for Tracking and Visualizing Collaboration Metrics in Real-time and for Later Analysis,",
+            "href": "http://www.dodccrp.org/events/10th_ICCRTS/CD/papers/102.pdf"
+          }
+        ],
+        [
+          {
+            "text": "with Peter Bono"
+          }
+        ],
+        [
+          {
+            "text": "10th International Command and Control Research and Technology Symposium,"
+          }
+        ],
+        [
+          {
+            "text": "McLean, Virginia, June 2005."
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "UML and Human Performance Modeling",
+            "href": "http://www.gscassociates.com/UML_HPM.doc"
+          }
+        ],
+        [
+          {
+            "text": "A white paper written for US Army Research Lab under contract DAAD19-01-C-0065"
+          }
+        ],
+        [
+          {
+            "text": "March 2005."
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Graphics standards",
+            "href": "http://portal.acm.org/citation.cfm?id=778008.778016&coll=GUIDE&dl=GUIDE&CFID=96764974&CFTOKEN=29079391"
+          }
+        ],
+        [
+          {
+            "text": "A chapter in the book Computer Graphics Companion, Macmillan Press Ltd., Basingstoke, UK, 2002."
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Standards pipeline: work with the SEDRIS organization begins"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 34, Issue 1 (February 2000), Pages: 35 - 36"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Standards pipeline: ongoing standards work makes great strides",
+            "href": "http://doi.acm.org/10.1145/563666.563679"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 33, Issue 1 (February 1999), Pages: 40 - 42"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Spatial standardization",
+            "href": "http://doi.acm.org/10.1145/359293.359330"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 34, Issue 3 (August 2000), Pages: 38 - 41"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Summer meeting produces results",
+            "href": "http://doi.acm.org/10.1145/345370.352577"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 33, Issue 4 (November 2000), Pages: 32 - 34"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "BIIF, VRML and CGM",
+            "href": "http://doi.acm.org/10.1145/326460.326494"
+          }
+        ],
+        [
+          {
+            "text": "with Bernadette Kuzma, Richard F. Puk, and John Gebhardt"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 33, Issue 2 (May 1999), Pages: 54 - 60"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "The Development of the VRML 97 International Standard",
+            "href": "http://doi.ieeecomputersociety.org/10.1109/38.749123"
+          }
+        ],
+        [
+          {
+            "text": "with Rikk Carey and Richard F. Puk"
+          }
+        ],
+        [
+          {
+            "text": "IEEE Computer Graphics and Applications"
+          }
+        ],
+        [
+          {
+            "text": "Volume 19, Number 2, March/April 1999, pp. 52-58."
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Imaging and graphics business team addresses opportunities for standardization",
+            "href": "http://doi.acm.org/10.1145/307710.307724"
+          }
+        ],
+        [
+          {
+            "text": "with Paul ten Hagen"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 32, Issue 4 (November 1998), Pages: 37 - 40"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Overview of the Basic Image Interchange Format (BIIF)",
+            "href": "http://doi.acm.org/10.1145/282037.283870"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 32, Issue 2 (May 1998), Pages: 40 - 41"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "PIKS and BIIF explored",
+            "href": "http://doi.acm.org/10.1145/282037.282048"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 32, Issue 2 (May 1998), Pages: 38 - 39"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Standards work intensifies with creation of business teams",
+            "href": "http://doi.acm.org/10.1145/281278.281298"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 32, Issue 3 (August 1998), Pages: 36 - 39"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Standards pipeline: the OpenGL specification",
+            "href": "http://doi.acm.org/10.1145/271283.271292"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 31, Issue 2 (May 1997), Pages: 17 - 18"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "The development of international standards",
+            "href": "http://doi.acm.org/10.1145/271247.271265"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 31, Issue 4 (November 1997), Pages: 27 - 28"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Standards pipeline: PNG, VRML 97, BIIF, imaging standards",
+            "href": "http://doi.acm.org/10.1145/262171.262179"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics archive"
+          }
+        ],
+        [
+          {
+            "text": "Volume 31, Issue 3 (August 1997), Pages: 18 - 20"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Standards pipeline",
+            "href": "http://doi.acm.org/10.1145/232301.232351"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 30, Issue 3 (August 1996), Pages: 83 - 84"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Standardisation-opportunity or constraint?",
+            "href": "http://doi.acm.org/10.1145/218380.218534"
+          },
+          {
+            "text": " (panel session)"
+          }
+        ],
+        [
+          {
+            "text": "with David Arnold, Jack Bresenham, Ken Brodlie, Jan Hardenbergh, Paul van Binst, Andries van Dam"
+          }
+        ],
+        [
+          {
+            "text": "Proceedings of the 22nd annual conference on Computer graphics and interactive techniques, Pages: 499 - 501"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Sharing Standards: The new media",
+            "href": "http://doi.acm.org/10.1145/182987.214782"
+          }
+        ],
+        [
+          {
+            "text": "with Roy Rada"
+          }
+        ],
+        [
+          {
+            "text": "Communications of the ACM, Volume 37, Issue 9 (September 1994), Pages: 23 - 25"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "PREMO: An ISO Standard for Presentation Environment for Multimedia Objects",
+            "href": "http://doi.acm.org/10.1145/192593.192633"
+          }
+        ],
+        [
+          {
+            "text": "with I. Herman, P. ten Hagen, and G. Reynolds, J. Davy, D. Duce,, W. Hewitt, K. Kansy, B. Lurvey, R. Puk, H. Stenzel"
+          }
+        ],
+        [
+          {
+            "text": "IEEE Multimedia, 1994"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "The role of consensus",
+            "href": "http://doi.acm.org/10.1145/175276.175286"
+          }
+        ],
+        [
+          {
+            "text": "with Roy Rada and Christopher Haynes"
+          }
+        ],
+        [
+          {
+            "text": "Communications of the ACM, Volume 37, Issue 4 (April 1994), Pages: 15 - 16"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Introduction to the computer graphics reference model",
+            "href": "http://doi.acm.org/10.1145/165529.165539"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 27, Issue 2 (September 1993), Pages: 108 - 119"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "X3H3 standards report",
+            "href": "http://doi.acm.org/10.1145/142413.142441"
+          }
+        ],
+        [
+          {
+            "text": "ACM SIGGRAPH Computer Graphics, Volume 26, Issue 3 (August 1992), Pages: 221 - 226"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "The Approach to Formal Specifications by ANSI X3H3"
+          }
+        ],
+        [
+          {
+            "text": "Invited paper at the Workshop on the Certification of Graphics Standards"
+          }
+        ],
+        [
+          {
+            "text": "Steensel, The Netherlands, June 7-11, 1992"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Graphics Networking and Distributed Computing",
+            "href": "http://www.springer.com/west/home/new+&amp;+forthcoming+titles+(default)?SGWID=4-40356-22-1366946-0"
+          }
+        ],
+        [
+          {
+            "text": "a chapter in Graphics and Communications"
+          }
+        ],
+        [
+          {
+            "text": "Springer Verlag, 1991"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "CALS Graphics Standards,"
+          }
+        ],
+        [
+          {
+            "text": "Proceedings NCGA, Volume 13, pp. 570-598, 1990"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "A Graphical Gaze into the Future, Parts 1 and 2"
+          }
+        ],
+        [
+          {
+            "text": "Unix Technology Advisor, pp. 24-30, April 1990 and pp. 23-28, May 1990"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Understanding the Complexities of Graphical Data Exchange"
+          }
+        ],
+        [
+          {
+            "text": "Unix Technology Newsletter, September 1989, pp.13-18"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Avoiding Serious Mistakes When You Develop a Systems Communication Strategy"
+          }
+        ],
+        [
+          {
+            "text": "Unix Technology Advisor, May 1989, pp. 8-14"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Computer Graphics Standards"
+          }
+        ],
+        [
+          {
+            "text": "Data Transfer Newsletter, Omnicom, April 1988"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Extending the CGM for Publishing and Technical Drawing Exchange",
+            "href": "http://portal.acm.org/citation.cfm?id=56642"
+          }
+        ],
+        [
+          {
+            "text": "a chapter in Eurographic Seminars Tutorials And Perspectives In Computer Graphics"
+          }
+        ],
+        [
+          {
+            "text": "CGM in the Real World (A.M. Mumford and M.W. Skall, eds.)"
+          }
+        ],
+        [
+          {
+            "text": "Springer Verlag, 1988"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "The Future of ISO Graphics Standards"
+          }
+        ],
+        [
+          {
+            "text": "IEEE Computer Graphics and Applications, pp. 82-83"
+          }
+        ],
+        [
+          {
+            "text": "Volume 8, Number 4, July 1988"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "The Reference Model for Computer Graphics, with Eileen McGinnis"
+          }
+        ],
+        [
+          {
+            "text": "IEEE Computer Graphics and Applications, pp. 17-23"
+          }
+        ],
+        [
+          {
+            "text": "Volume 6, Number 8, August 1986"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Reference Models for the User Interface"
+          }
+        ],
+        [
+          {
+            "text": "Invited paper SIGGCHI Workshop on User Interface Reference Models, April 1986"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Reference Models for User Interfaces"
+          }
+        ],
+        [
+          {
+            "text": "SIGGCHI Standards Workshop, San Francisco, California, April 15, 1985"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Conformance Testing and Quality Assessment of Graphics Systems"
+          }
+        ],
+        [
+          {
+            "text": "Proceedings, Trends and Applications 1985, IEEE Computer Society, 1985 pp.10-16"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Graphic Standards Vie for Acceptance to Meet Differing Goals, with Edmund Van Deusen"
+          }
+        ],
+        [
+          {
+            "text": "Computer Technology Review, pp. 119-125, Spring 1985"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "An Approach to the Formal Specifications of Computer Graphics Systems"
+          }
+        ],
+        [
+          {
+            "text": "Computer and Graphics"
+          }
+        ],
+        [
+          {
+            "text": "Volume 8, Number 1, 1984"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "The Specification of Computer Graphics Systems"
+          }
+        ],
+        [
+          {
+            "text": "IEEE Computer Graphics and Applications"
+          }
+        ],
+        [
+          {
+            "text": "Volume 3, Number 6, September 1983"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Message Based Distributed Processing"
+          }
+        ],
+        [
+          {
+            "text": "IEEE Real Time Systems Symposium, pp. 170-183"
+          }
+        ],
+        [
+          {
+            "text": "Los Angeles, California, December 7-9, 1982"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "The PMIG Formal Specification"
+          }
+        ],
+        [
+          {
+            "text": "Invited paper, Workshop on the Certification of Graphics Standards"
+          }
+        ],
+        [
+          {
+            "text": "Rixensart, Belgium, October 26-29, 1982"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "A Formal Specification of the Programmer's Minimal Interface to Graphics, with Ed Post"
+          }
+        ],
+        [
+          {
+            "text": "American National Standards Institute"
+          }
+        ],
+        [
+          {
+            "text": "Computer Graphics Standards Committee,"
+          }
+        ],
+        [
+          {
+            "text": "Document Number: X3H3/82/136, September 1982"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "A High Level Language for Real-Time Digital Signal Processing"
+          }
+        ],
+        [
+          {
+            "text": "Fifteenth Asilomar Conference on Circuits, systems, and Computers, pp. 165-170"
+          }
+        ],
+        [
+          {
+            "text": "Pacific Grove, California, November 1981"
+          }
+        ]
+      ]
+    ]
+  },
+  {
+    "title": "Presentations and Courses",
+    "items": [
+      [
+        [
+          {
+            "text": "Workshop, Which Document Formats are Suitable for Archival?",
+            "href": "http://howard.capv.com/documation98/Friday.html"
+          }
+        ],
+        [
+          {
+            "text": "with Charles Goldfarb, Jeff Smith, Jerry Smith and Steve Zilles"
+          }
+        ],
+        [
+          {
+            "text": "Documation 97, February 28, 1997, Santa Clara, California, Convention Center"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Chairman and Organizer, "
+          },
+          {
+            "text": "VRML Conformance Testing Workshop",
+            "href": "http://www.netmud.com/~glenn/vrml97-workshops/confirmed.html#testing"
+          }
+        ],
+        [
+          {
+            "text": "SIGGRAPH 96, August 5, 1996"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Graphics Standards"
+          }
+        ],
+        [
+          {
+            "text": "Federal Office Exposition, April 1986"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Local Area Networks"
+          }
+        ],
+        [
+          {
+            "text": "One day short course, Association for Computing Machinery, 1987"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Local Area Networks"
+          }
+        ],
+        [
+          {
+            "text": "One day short course, Association for Computing Machinery, 1989"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Graphics Standards and Specifications"
+          }
+        ],
+        [
+          {
+            "text": "Two day tutorial Graphic Communications Association, 1989-90"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Concepts of Open Systems in ISDN"
+          }
+        ],
+        [
+          {
+            "text": "Four day short course, University of Irvine, California"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Computer Graphics Standards"
+          }
+        ],
+        [
+          {
+            "text": "Full day tutorial at"
+          }
+        ],
+        [
+          {
+            "text": "1990 Federal Computer Conference and"
+          }
+        ],
+        [
+          {
+            "text": "1990 Defense and Government Computer Conference"
+          }
+        ],
+        [
+          {
+            "text": "Washington DC, September 18, 1990"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Computer Graphics: Software Technology and Hardware Components"
+          }
+        ],
+        [
+          {
+            "text": "Four day course at"
+          }
+        ],
+        [
+          {
+            "text": "Naval Surface Warfare Center, Dahlgreen, Virginia, May 1-4, 1990"
+          }
+        ],
+        [
+          {
+            "text": "Naval Surface Warfare Center, White Oak, Maryland, May 7-10, 1990"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "ISO and ANSI Standardization"
+          }
+        ],
+        [
+          {
+            "text": "Electronic Imagery Archives Planning Workshop"
+          }
+        ],
+        [
+          {
+            "text": "Falls Church, VA, March 4-6, 1997"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "JTC 1/SC 24 Approach to Collaboration"
+          }
+        ],
+        [
+          {
+            "text": "JTC 1 GII Standards Operational Roundtable"
+          }
+        ],
+        [
+          {
+            "text": "Reston, VA, July 23-24, 1997"
+          }
+        ]
+      ]
+    ]
+  },
+  {
+    "title": "Program Committees",
+    "items": [
+      [
+        [
+          {
+            "text": "9th International Conference on 3D Web Technology",
+            "href": "http://www.web3d.org/s2004/"
+          },
+          {
+            "text": ", Monterey, California USA, April 2004"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Conference on the Virtual Reality Modeling Language and Web 3D Technologies",
+            "href": "http://www.cybernetix.com/~verge/vrml99/mirror/vrml99/cfp-frame.html"
+          },
+          {
+            "text": ", Paderborn, Germany, February 1999"
+          }
+        ]
+      ],
+      [
+        [
+          {
+            "text": "Eurographics, 1995",
+            "href": "http://www.cwi.nl/conferences/Eurograph95/IPC.html"
+          },
+          {
+            "text": ", Maastricht, The Netherlands, 28 August - 1 September 1995"
+          }
+        ]
+      ]
+    ]
+  }
+]
