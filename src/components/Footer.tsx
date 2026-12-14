@@ -10,21 +10,24 @@ async function getCurrentYear() {
   return new Date().getFullYear();
 }
 
-const explore = [
-  { label: "Home", href: "/" },
+const records = [
+  { label: "Tennessee County Records", href: "/#county-records" },
+  { label: "Bedford County Original Records", href: "/historical-records/bedford" },
+  { label: "Copies by E-mail", href: "/#other-records" },
+  { label: "Ordering & Shipping", href: "/#ordering" },
+  { label: "License Agreement", href: "/historical-records/license" },
+  { label: "Your Cart", href: "/cart" },
+];
+
+const company = [
+  { label: "Systems Engineering & Consulting", href: "/systems-engineering" },
   { label: "Collaboration", href: "/collaboration" },
   { label: "Modeling, Simulation & Analysis", href: "/modeling-simulation-analysis" },
   { label: "Digital Libraries", href: "/digital-libraries" },
   { label: "Clients", href: "/clients" },
   { label: "Publications", href: "/publications" },
-  { label: "Contact", href: "/contact" },
-];
-
-const products = [
   { label: "Software Products", href: "/products" },
-  { label: "Historical Record Products", href: "/historical-records" },
-  { label: "Tennessee County Records", href: "/historical-records#county-records" },
-  { label: "Ordering & Shipping", href: "/historical-records#ordering" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const resources = [
@@ -51,9 +54,9 @@ export async function Footer() {
         </div>
 
         <div className="text-left">
-          <h3 className={headingClass}>Explore</h3>
+          <h3 className={headingClass}>Historical Records</h3>
           <ul className="mt-5 space-y-3">
-            {explore.map((l) => (
+            {records.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className={linkClass}>
                   {l.label}
@@ -64,9 +67,9 @@ export async function Footer() {
         </div>
 
         <div className="text-left">
-          <h3 className={headingClass}>Products</h3>
+          <h3 className={headingClass}>Our Company</h3>
           <ul className="mt-5 space-y-3">
-            {products.map((l) => (
+            {company.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className={linkClass}>
                   {l.label}

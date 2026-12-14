@@ -22,7 +22,7 @@ export default function NotFound() {
             Go to the home page
             <ArrowRight className={arrowMove} />
           </Link>
-          <Link href="/historical-records" className={btn.outline}>
+          <Link href="/" className={btn.outline}>
             Historical record products
           </Link>
         </div>

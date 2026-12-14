@@ -55,7 +55,7 @@ export function PageHero({
           </Reveal>
           {actions && (
             <Reveal delay={300}>
-              <div className="mt-8 flex flex-col gap-4 sm:mt-10 sm:flex-row sm:flex-wrap">{actions}</div>
+              <div className="hero-actions mt-8 flex flex-col gap-4 sm:mt-10 sm:flex-row sm:flex-wrap">{actions}</div>
             </Reveal>
           )}
           {meta && (

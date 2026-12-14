@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
-import { site } from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -13,12 +12,16 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "GSC Associates | Systems Engineering, Research & Development",
+    default: "GSC Associates | Historical Record Products on CD-ROM",
     template: "%s | GSC Associates",
   },
-  description: site.description,
+  description:
+    "GSC Associates publishes Tennessee county historical records on CD-ROM for historians, family history researchers, and genealogists.",
   keywords: [
     "GSC Associates",
+    "historical records",
+    "genealogy",
+    "CD-ROM",
     "SDVOSB",
     "Service Disabled Veteran Owned Small Business",
     "systems engineering",

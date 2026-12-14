@@ -4,14 +4,17 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Menu, ShoppingCart, X } from "lucide-react";
+import { useCart } from "@/lib/cart";
 import { mainNav, type NavItem } from "@/lib/site";
 
 const isActive = (pathname: string | null, href: string) =>
   pathname !== null && (href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`));
 
 const itemActive = (pathname: string | null, item: NavItem) =>
-  "children" in item ? item.children.some((c) => isActive(pathname, c.href)) : isActive(pathname, item.href);
+  "children" in item
+    ? pathname !== null && !!item.match && isActive(pathname, item.match)
+    : isActive(pathname, item.href);
 
 const linkBase =
   "relative inline-flex items-center gap-1 text-sm font-medium transition-colors hover:text-blue-700 after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:bg-blue-700 after:transition-all after:duration-300 hover:after:w-full";
@@ -112,6 +115,25 @@ function MobileNavWithPath({ onNavigate }: { onNavigate: () => void }) {
   return <MobileNav pathname={usePathname()} onNavigate={onNavigate} />;
 }
 
+function CartLink({ onClick }: { onClick: () => void }) {
+  const { count } = useCart();
+  return (
+    <Link
+      href="/cart"
+      onClick={onClick}
+      className="relative inline-flex h-11 w-11 items-center justify-center rounded-lg border border-slate-200 text-slate-800 transition-colors hover:border-blue-300 hover:text-blue-700"
+      aria-label={count > 0 ? `Cart, ${count} item${count === 1 ? "" : "s"}` : "Cart"}
+    >
+      <ShoppingCart className="h-5 w-5" />
+      {count > 0 && (
+        <span className="absolute -right-1.5 -top-1.5 flex h-5 min-w-5 items-center justify-center rounded-full bg-amber-400 px-1 text-xs font-bold text-slate-900">
+          {count}
+        </span>
+      )}
+    </Link>
+  );
+}
+
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
@@ -154,6 +176,7 @@ export function Header() {
         </Suspense>
 
         <div className="flex items-center gap-3">
+          <CartLink onClick={close} />
           <Link
             href="/contact"
             className="hidden rounded-full bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-blue-800 hover:shadow-lg hover:shadow-blue-700/25 sm:inline-flex"

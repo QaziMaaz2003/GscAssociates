@@ -8,6 +8,10 @@ export type RecordProduct = {
   note?: string;
   /** "cd" products ship on CD-ROM, "email" products are delivered by e-mail. */
   kind: "cd" | "email";
+  /** Number of CDs in the product (CD products only). Defaults to 1. Postage is based on the total CD count. */
+  cds?: number;
+  /** Shipping is included in the price (the all-thirty-CD Bedford set). */
+  freeShipping?: boolean;
 };
 
 export type ProductGroup = {
@@ -126,7 +130,7 @@ export const counties: County[] = [
         products: [
           { catalog: "BCT-DEI-1", title: "Deed Index, Volume 1, 1807-1840", price: 5.95, kind: "cd" },
           { catalog: "BCT-DEI-2", title: "Deed Index, Volume 2, 1840-1875", price: 5.95, kind: "cd" },
-          { catalog: "BCT-DEI-4", title: "Deed Index, Volume 1 and Volume 2", note: "Two CDs", price: 9.95, kind: "cd" },
+          { catalog: "BCT-DEI-4", title: "Deed Index, Volume 1 and Volume 2", note: "Two CDs", price: 9.95, kind: "cd", cds: 2 },
         ],
       },
       {
@@ -145,6 +149,8 @@ export const counties: County[] = [
             note: "When purchasing all thirty CDs at one time, a special discounted price applies. This price includes free shipping.",
             price: 150,
             kind: "cd",
+            cds: 30,
+            freeShipping: true,
           },
         ],
       },
@@ -421,36 +427,38 @@ export const surveyServices: RecordProduct[] = [
   },
 ];
 
-/** Shipping cost by number of CDs (NOT products) ordered. */
-export const shippingCosts: [cds: number, cost: number][] = [
-  [1, 3.9],
-  [2, 3.9],
-  [3, 4.7],
-  [4, 4.7],
-  [5, 4.7],
-  [6, 4.7],
-  [7, 4.7],
-  [8, 5.4],
-  [9, 5.7],
-  [10, 5.4],
-  [11, 5.4],
-  [12, 6.05],
-  [13, 6.05],
-  [14, 8],
-  [15, 8],
-  [16, 8],
-  [17, 8],
-  [18, 8],
-  [19, 8],
-  [20, 8],
-];
-
 export const legacyLinks = {
   indexes: legacy("indices.html"),
   secondDistrictIntro: legacy("Second_District.html"),
   sampleVolume: legacy("DEI_1/index.htm"),
   tsla: "https://sos.tn.gov/tsla",
 };
+
+/** The WPA CD set for a county, as an orderable product. */
+export function countyProduct(county: County): RecordProduct {
+  return {
+    catalog: county.catalog,
+    title: `${county.name} County, Tennessee Records, Transcriptions and Indexes Prepared by the WPA`,
+    price: county.price,
+    kind: "cd",
+    cds: county.cds,
+  };
+}
+
+/** Every product that can be ordered, keyed by catalog number. */
+const catalogue = new Map<string, RecordProduct>(
+  [
+    ...counties.map(countyProduct),
+    ...counties.flatMap((c) => c.groups?.flatMap((g) => g.products) ?? []),
+    ...emailServices,
+    ...surveyServices,
+  ].map((p) => [p.catalog, p]),
+);
+
+export const findProduct = (catalog: string) => catalogue.get(catalog);
+
+/** Number of CDs a product contributes to the postage calculation. */
+export const cdsOf = (product: RecordProduct) => (product.kind === "cd" ? (product.cds ?? 1) : 0);
 
 /** Builds a mailto link that pre-fills an order request for a product. */
 export function orderMailto(product: { catalog: string; title: string; price: number }) {

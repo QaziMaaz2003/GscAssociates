@@ -1,8 +1,9 @@
 import { Disc3, Mail, Send } from "lucide-react";
 import { formatPrice, orderMailto, type RecordProduct } from "@/lib/records";
+import { BuyButtons } from "./BuyButtons";
 import { Reveal } from "./Reveal";
 
-/** A single orderable record product (no checkout backend yet: ordering opens a pre-filled e-mail). */
+/** A single orderable record product. CDs are bought online; e-mailed copies are requested by e-mail. */
 export function ProductRow({ product }: { product: RecordProduct }) {
   const Icon = product.kind === "cd" ? Disc3 : Mail;
   return (
@@ -15,15 +16,19 @@ export function ProductRow({ product }: { product: RecordProduct }) {
         <h4 className="mt-1 text-base font-semibold leading-snug text-slate-900">{product.title}</h4>
         {product.note && <p className="mt-1.5 text-sm leading-normal text-slate-600">{product.note}</p>}
       </div>
-      <div className="flex items-center justify-between gap-4 sm:flex-col sm:items-end sm:justify-center">
+      <div className="flex flex-col gap-3 sm:items-end sm:justify-center">
         <p className="text-2xl font-bold text-slate-900">{formatPrice(product.price)}</p>
-        <a
-          href={orderMailto(product)}
-          className="inline-flex items-center gap-2 rounded-full bg-amber-400 px-4 py-2 text-sm font-semibold text-slate-900 transition-all hover:-translate-y-0.5 hover:bg-amber-300"
-        >
-          <Send className="h-4 w-4" />
-          Order by e-mail
-        </a>
+        {product.kind === "cd" ? (
+          <BuyButtons product={product} />
+        ) : (
+          <a
+            href={orderMailto(product)}
+            className="inline-flex items-center gap-2 rounded-full bg-amber-400 px-4 py-2 text-sm font-semibold text-slate-900 transition-all hover:-translate-y-0.5 hover:bg-amber-300"
+          >
+            <Send className="h-4 w-4" />
+            Order by e-mail
+          </a>
+        )}
       </div>
     </div>
   );

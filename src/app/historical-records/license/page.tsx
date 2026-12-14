@@ -40,7 +40,7 @@ export default function LicensePage() {
               Read the agreement
               <ArrowRight className={arrowMove} />
             </a>
-            <Link href="/historical-records" className={btn.outline}>
+            <Link href="/" className={btn.outline}>
               <ArrowLeft className="h-5 w-5" />
               Back to products
             </Link>

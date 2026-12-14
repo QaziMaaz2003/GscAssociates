@@ -15,47 +15,39 @@ export const site = {
 } as const;
 
 export type NavLink = { label: string; href: string; description?: string };
-export type NavItem = NavLink | { label: string; children: NavLink[] };
+export type NavGroup = { label: string; children: NavLink[]; /** Path prefix that marks the group as active. */ match?: string };
+export type NavItem = NavLink | NavGroup;
 
+/** The historical record products are the focus of the site; company information lives in the footer. */
 export const mainNav: NavItem[] = [
   { label: "Home", href: "/" },
   {
-    label: "Capabilities",
+    label: "Historical Records",
+    match: "/historical-records",
     children: [
       {
-        label: "Collaboration",
-        href: "/collaboration",
-        description: "Human-computer interfaces and collaborative work",
+        label: "Tennessee County Records",
+        href: "/#county-records",
+        description: "WPA transcriptions and indexes on CD-ROM",
       },
       {
-        label: "Modeling, Simulation & Analysis",
-        href: "/modeling-simulation-analysis",
-        description: "MSA as an integral part of collaborative environments",
+        label: "Bedford County Original Records",
+        href: "/historical-records/bedford",
+        description: "Court records, deeds and more",
       },
       {
-        label: "Digital Libraries",
-        href: "/digital-libraries",
-        description: "On-line libraries from paper and microfilm",
+        label: "Copies by E-mail",
+        href: "/#other-records",
+        description: "Individual records and survey copies",
+      },
+      {
+        label: "License Agreement",
+        href: "/historical-records/license",
+        description: "Please review before ordering",
       },
     ],
   },
-  {
-    label: "Products",
-    children: [
-      {
-        label: "Software Products",
-        href: "/products",
-        description: "MMS, Macintosh software and OEM technology",
-      },
-      {
-        label: "Historical Record Products",
-        href: "/historical-records",
-        description: "Tennessee county records on CD-ROM",
-      },
-    ],
-  },
-  { label: "Clients", href: "/clients" },
-  { label: "Publications", href: "/publications" },
+  { label: "Ordering & Shipping", href: "/#ordering" },
 ];
 
 /** Build an Unsplash image URL for a photo id. */

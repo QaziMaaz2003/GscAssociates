@@ -76,7 +76,7 @@ export default function ProductsPage() {
               View our products
               <ArrowRight className={arrowMove} />
             </a>
-            <Link href="/historical-records" className={btn.outline}>
+            <Link href="/" className={btn.outline}>
               Historical record products
             </Link>
           </>
@@ -249,7 +249,7 @@ export default function ProductsPage() {
                   GSC Associates publishes historical records on CD-ROM. This set of publications will be of interest to
                   historians, family history researchers, and genealogists.
                 </p>
-                <Link href="/historical-records" className={`${btn.blue} mt-8`}>
+                <Link href="/" className={`${btn.blue} mt-8`}>
                   Browse historical records
                   <ArrowRight className={arrowMove} />
                 </Link>

@@ -12,14 +12,14 @@ import {
   Film,
   MousePointerClick,
   Printer,
-  Send,
 } from "lucide-react";
+import { BuyButtons } from "@/components/BuyButtons";
 import { ContactCta } from "@/components/ContactCta";
 import { HeroCard, PageHero } from "@/components/PageHero";
 import { ProductList } from "@/components/ProductList";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
-import { counties, countyCdLabel, formatPrice, getCounty, legacyLinks, orderMailto } from "@/lib/records";
+import { counties, countyCdLabel, countyProduct, formatPrice, getCounty, legacyLinks } from "@/lib/records";
 import { arrowMove, btn } from "@/lib/ui";
 
 export function generateStaticParams() {
@@ -59,11 +59,7 @@ export default async function CountyPage({ params }: PageProps<"/historical-reco
   const index = counties.findIndex((c) => c.slug === county.slug);
   const prev = counties[(index - 1 + counties.length) % counties.length];
   const next = counties[(index + 1) % counties.length];
-  const wpaProduct = {
-    catalog: county.catalog,
-    title: `${county.name} County, Tennessee Records, Transcriptions and Indexes Prepared by the WPA`,
-    price: county.price,
-  };
+  const wpaProduct = countyProduct(county);
 
   return (
     <>
@@ -85,11 +81,8 @@ export default async function CountyPage({ params }: PageProps<"/historical-reco
         }
         actions={
           <>
-            <a href={orderMailto(wpaProduct)} className={btn.amber}>
-              <Send className="h-5 w-5" />
-              Order by e-mail · {formatPrice(county.price)}
-            </a>
-            <Link href="/historical-records#county-records" className={btn.outline}>
+            <BuyButtons product={wpaProduct} size="lg" align="start" />
+            <Link href="/#county-records" className={btn.outline}>
               <ArrowLeft className="h-5 w-5" />
               All counties
             </Link>
